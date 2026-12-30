@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Image Detector</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>AI-Generated Image Classifier</h1>
+    <p class="subtitle">Upload an image to check whether it is <strong>REAL</strong> or <strong>AI-generated (FAKE)</strong>.</p>
+
+    <label id="drop-zone" for="file-input">
+      <span id="drop-text">Drag &amp; drop an image here, or click to browse</span>
+      <img id="preview" alt="Image preview" hidden>
+    </label>
+    <input id="file-input" type="file" accept="image/*" hidden>
+
+    <button id="predict-btn" disabled>Analyze Image</button>
+    <p id="error" class="error" hidden></p>
+
+    <section id="result" hidden>
+      <h2 id="result-label"></h2>
+      <div class="bar-track"><div id="result-bar"></div></div>
+      <p id="result-confidence"></p>
+    </section>
+  </main>
+  <script src="/static/script.js"></script>
+</body>
+</html>
